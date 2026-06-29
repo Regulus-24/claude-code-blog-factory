@@ -9,7 +9,7 @@
 ## 第一步：复制本仓库
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/claude-code-blog-factory.git
+git clone https://github.com/Regulus-24/claude-code-blog-factory.git
 cd claude-code-blog-factory
 ```
 
